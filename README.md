@@ -14,11 +14,14 @@ Ersetze oben `[Dein Name]` durch deinen Namen. Schreibe nach jedem Kurstag unter
 - Ich habe Git und VS Code eingerichtet.
 - Die Installation von .NET fand ich schwierig.
 - Ich habe mein erstes Repository erstellt.
-<!-- Was habe ich heute gelernt? (mind. 3 Sätze/Stichpunkte) -->
+
 
 ## Tag 2 – 01.12.2026
 
-<!-- Was habe ich heute gelernt? -->
+- Ich habe verschiedene Datentypen kennengelernt.
+- Ich habe eine for-Schleife programmiert.
+- Ich habe Docker installiert und getestet.
+- Ich habe Änderungen auf GitHub hochgeladen.
 
 ## Tag 3 – 12.12.2026 (Blended Learning)
 
