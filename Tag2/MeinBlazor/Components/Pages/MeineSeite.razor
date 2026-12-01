@@ -3,22 +3,31 @@
 
 <h1>Samuele Genova</h1>
 
-<h3>Meine Lieblingsdinge</h3>
-
-<ul>
-    @foreach (var ding in lieblingsdinge)
-    {
-        <li>@ding</li>
-    }
-</ul>
-
+<button @onclick="Umschalten">Liste ein-/ausblenden</button>
 <button @onclick="Hinzufuegen">Hinzufügen</button>
 
+@if (anzeigen)
+{
+    <ul>
+        @foreach (var ding in lieblingsdinge)
+        {
+            <li>@ding</li>
+        }
+    </ul>
+}
+
 @code {
+    private bool anzeigen = true;
+
     private List<string> lieblingsdinge = new()
     {
         "Fussball", "Autos", "Reisen"
     };
+
+    private void Umschalten()
+    {
+        anzeigen = !anzeigen;
+    }
 
     private void Hinzufuegen()
     {
