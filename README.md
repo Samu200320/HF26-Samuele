@@ -1,4 +1,4 @@
-# HF26 – Lerntagebuch von [Dein Name]
+# HF26 – Lerntagebuch von Samuele Genova
 
 ![Check](../../actions/workflows/check.yml/badge.svg)
 
@@ -10,7 +10,10 @@
 Ersetze oben `[Dein Name]` durch deinen Namen. Schreibe nach jedem Kurstag unter die passende Überschrift mindestens 3 Sätze oder Stichpunkte dazu, was du gelernt hast.
 
 ## Tag 1 – 28.11.2026
-
+- Ich habe gelernt, wie GitHub funktioniert.
+- Ich habe Git und VS Code eingerichtet.
+- Die Installation von .NET fand ich schwierig.
+- Ich habe mein erstes Repository erstellt.
 <!-- Was habe ich heute gelernt? (mind. 3 Sätze/Stichpunkte) -->
 
 ## Tag 2 – 01.12.2026
