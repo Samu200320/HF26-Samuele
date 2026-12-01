@@ -1,0 +1,27 @@
+@page "/meineseite"
+@rendermode InteractiveServer
+
+<h1>Samuele Genova</h1>
+
+<h3>Meine Lieblingsdinge</h3>
+
+<ul>
+    @foreach (var ding in lieblingsdinge)
+    {
+        <li>@ding</li>
+    }
+</ul>
+
+<button @onclick="Hinzufuegen">Hinzufügen</button>
+
+@code {
+    private List<string> lieblingsdinge = new()
+    {
+        "Fussball", "Autos", "Reisen"
+    };
+
+    private void Hinzufuegen()
+    {
+        lieblingsdinge.Add("Neues Lieblingsding");
+    }
+}
